@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FormaMax — 60-Second Posture &amp; Presence Check (Android Beta)</title>
+  <meta name="description" content="Estimate your posture improvement potential in 60 seconds. No photo required, optional photos stay 100% on-device. Join the free Android beta waitlist." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">F</span>
+        <span>FormaMax</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">How it works</a>
+        <a href="#privacy">Privacy</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <span class="pill">Android Beta Waitlist · Ages 16+</span>
+          <h1>Stand taller and look sharper in 4 minutes a day.</h1>
+          <p class="lead">
+            Take a 60-second habit quiz to get a practical posture and mobility plan built around what you can actually improve. No forced selfies, and optional check-in photos never leave your phone.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#waitlist">Join Free Android Waitlist</a>
+            <a class="btn btn-secondary" href="#privacy">How We Protect Photos</a>
+          </div>
+          <div class="trust-line">
+            <span>On-device photo processing</span>
+            <span>Visual keyframe cues</span>
+            <span>No medical claims</span>
+          </div>
+        </div>
+
+        <aside class="card preview-card" aria-label="Quick habit preview">
+          <h2>Quick 3-Tap Estimate Preview</h2>
+          <p class="sub">Try a sample of the habit-based check right here (runs locally in your browser).</p>
+
+          <div class="q-group">
+            <label>Daily screen / desk time</label>
+            <div class="option-row" data-group="desk">
+              <button type="button" class="option-btn" data-val="8">Under 3h</button>
+              <button type="button" class="option-btn active" data-val="18">3h – 7h</button>
+              <button type="button" class="option-btn" data-val="26">7h+</button>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label>Primary focus</label>
+            <div class="option-row" data-group="goal">
+              <button type="button" class="option-btn active" data-val="12">Taller stance</button>
+              <button type="button" class="option-btn" data-val="10">Neck &amp; shoulders</button>
+              <button type="button" class="option-btn" data-val="9">Profile &amp; habits</button>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label>Weekly mobility or workouts</label>
+            <div class="option-row" data-group="move">
+              <button type="button" class="option-btn active" data-val="14">Rarely</button>
+              <button type="button" class="option-btn" data-val="9">1 – 2 times</button>
+              <button type="button" class="option-btn" data-val="4">3+ times</button>
+            </div>
+          </div>
+
+          <div class="result-box" aria-live="polite">
+            <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); font-weight: 600;">
+              Estimated Improvement Room (30-Day Range)
+            </div>
+            <div class="result-range" id="previewScore">52–60 / 100 baseline</div>
+            <p class="result-note" id="previewNote">
+              High daily posture load. Start with 4-minute chest opening, chin tucks, and wall mobility resets.
+            </p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section" id="features">
+        <h2 class="section-title">Built for consistency, not gimmicks</h2>
+        <p class="section-sub">
+          Most apps judge bone structure you cannot change and lock everything behind cloud uploads. FormaMax focuses on repeatable posture habits and clear visual routines.
+        </p>
+        <div class="grid-3">
+          <article class="card feature-card">
+            <h3>1. 60-Second Quiz First</h3>
+            <p>Start with lifestyle, desk hours, sleep, and pain points. Get a stable baseline score range and clear focus areas even without taking a single photo.</p>
+          </article>
+          <article class="card feature-card">
+            <h3>2. Visual Keyframe Cues</h3>
+            <p>Short 3–5 minute daily sessions with crisp step-by-step character keyframes, breathing timers, and one-line cues—no walls of text or bloated videos.</p>
+          </article>
+          <article class="card feature-card">
+            <h3>3. Honest Progress Tracking</h3>
+            <p>Track streaks and optionally compare Day 1 vs latest photos privately on your device to watch how posture and daily habits evolve over time.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="privacy">
+        <h2 class="section-title">Layered Privacy: Your photos never leave your device</h2>
+        <p class="section-sub">
+          We keep sensitive body and face media strictly local, while using minimal anonymous diagnostics so the app stays reliable.
+        </p>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Always kept on your phone</h3>
+            <ul class="list-clean">
+              <li>All optional body and face check-in photos</li>
+              <li>On-device pose and face landmarks</li>
+              <li>Private Day 1 vs latest comparisons</li>
+              <li>No account login required to start</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Minimal anonymous app signals</h3>
+            <ul class="list-clean">
+              <li>Crash and stability reports (no photos attached)</li>
+              <li>Anonymous feature usage counts</li>
+              <li>Google Play subscription verification status</li>
+              <li>Never sold or shared for ad tracking</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="waitlist">
+        <div class="waitlist-card">
+          <h2 class="section-title" style="margin-bottom: 6px;">Get early access to the Android beta</h2>
+          <p class="section-sub" style="margin-bottom: 0;">
+            Leave your email to be notified when closed beta spots open on Google Play. Unsubscribe anytime; we do not send spam.
+          </p>
+
+          <!-- TODO(部署前替换): 将 data-endpoint 改为你的 Formspree / Tally 等表单 POST 接口 -->
+          <form class="waitlist-form" id="waitlistForm" data-endpoint="" novalidate>
+            <input
+              type="email"
+              id="emailInput"
+              name="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+              aria-label="Email address"
+            />
+            <button type="submit" class="btn btn-primary" id="submitBtn">Request Beta Invite</button>
+          </form>
+
+          <label class="checkbox-row">
+            <input type="checkbox" id="ageConfirm" />
+            <span>I am at least 16 years old and agree to the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms</a>.</span>
+          </label>
+
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>FormaMax</strong> · For entertainment and self-improvement reference only. Not a medical device, diagnosis, or treatment. Ages 16+.
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // 本地 3 题交互预览逻辑（零网络请求）
+    (function () {
+      var state = { desk: 18, goal: 12, move: 14 };
+      var scoreEl = document.getElementById("previewScore");
+      var noteEl = document.getElementById("previewNote");
+
+      function updatePreview() {
+        var strain = state.desk + state.goal + state.move;
+        var low = Math.max(38, Math.min(84, 96 - strain));
+        var high = Math.min(92, low + 8);
+        scoreEl.textContent = low + "–" + high + " / 100 baseline";
+        if (strain >= 44) {
+          noteEl.textContent = "High daily posture load. Start with 4-minute chest opening, chin tucks, and wall mobility resets.";
+        } else if (strain >= 32) {
+          noteEl.textContent = "Moderate desk tension pattern. Short daily shoulder and neck resets offer the fastest visible improvement.";
+        } else {
+          noteEl.textContent = "Strong baseline habits. Light mobility maintenance and posture check-ins help lock in your progress.";
+        }
+      }
+
+      document.querySelectorAll(".option-row").forEach(function (row) {
+        var group = row.getAttribute("data-group");
+        row.querySelectorAll(".option-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            row.querySelectorAll(".option-btn").forEach(function (b) {
+              b.classList.remove("active");
+            });
+            btn.classList.add("active");
+            state[group] = parseInt(btn.getAttribute("data-val"), 10);
+            updatePreview();
+          });
+        });
+      });
+
+      updatePreview();
+
+      // 等待名单表单提交逻辑（未配置后端表单地址时明确提示，绝不伪造成功）
+      var form = document.getElementById("waitlistForm");
+      var emailInput = document.getElementById("emailInput");
+      var ageConfirm = document.getElementById("ageConfirm");
+      var msgEl = document.getElementById("formMsg");
+      var submitBtn = document.getElementById("submitBtn");
+
+      function showMessage(text, type) {
+        msgEl.textContent = text;
+        msgEl.className = "form-msg show " + type;
+      }
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var email = (emailInput.value || "").trim();
+        var endpoint = (form.getAttribute("data-endpoint") || "").trim();
+
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          showMessage("Please enter a valid email address.", "error");
+          emailInput.focus();
+          return;
+        }
+        if (!ageConfirm.checked) {
+          showMessage("Please confirm you are 16 or older and accept the Privacy Policy and Terms.", "error");
+          return;
+        }
+        if (!endpoint) {
+          showMessage("Waitlist endpoint is not connected yet (preview mode). Connect a Formspree/Tally URL in data-endpoint before publishing.", "warn");
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Submitting...";
+
+        fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({ email: email, source: "formamax_waitlist", age_confirmed_16_plus: true })
+        })
+          .then(function (res) {
+            if (!res.ok) {
+              throw new Error("Request failed");
+            }
+            form.reset();
+            showMessage("You are on the list. We will email you when Android beta spots open.", "success");
+          })
+          .catch(function () {
+            showMessage("Could not submit right now. Please try again in a moment.", "error");
+          })
+          .finally(function () {
+            submitBtn.disabled = false;
+            submitBtn.textContent = "Request Beta Invite";
+          });
+      });
+    })();
+  </script>
+</body>
+</html>
